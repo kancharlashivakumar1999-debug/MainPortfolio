@@ -276,13 +276,6 @@ export default function App() {
               </div>
             ))}
           </div>
-
-          {certifications.length === 0 && (
-            <p className="mt-6 text-center font-mono text-xs text-muted">
-              No certifications listed in resume. Add any credentials inside{" "}
-              <code className="text-fg">src/data.ts</code> if available.
-            </p>
-          )}
         </Section>
 
         {/* Contact */}

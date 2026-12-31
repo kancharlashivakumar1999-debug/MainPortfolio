@@ -92,7 +92,7 @@ export const profile = {
   email: "kancharlashivakumar1999@gmail.com",
   phone: "+91 7893628598",
   linkedinText: "Shivakumar Kancharla",
-  linkedin: "", // Add full LinkedIn URL (resume lists name text only)
+  linkedin: "https://www.linkedin.com/in/shivakumar-kancharla-b6b84322a/",
   github: "", // Add GitHub URL (not listed in resume)
   resume: "/resume.pdf",
   resumeDownloadName: "Shivakumar_Kancharla_Software_Engineer.pdf",
